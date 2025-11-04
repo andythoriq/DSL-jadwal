@@ -1,0 +1,44 @@
+# Build artefacts
+source_gen/
+source_gen.caches/
+classes_gen/
+classes_gen.caches/
+tmp/
+build/
+build.tmp/
+artifacts/
+out/
+bin/
+target/
+*.class
+
+# IDE & MPS metadata caches
+.mps/
+.mps_global/
+.mps-cache/
+.mpsbuild/
+.mps-store/
+.mps-index/
+.mps-project/
+.idea/
+.gradle/
+*.iml
+*.log
+*.stacktrace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep core DSL source
+!**/structure/
+!**/editor/
+!**/behavior/
+!**/generator/
+!**/languageModels/
+!**/models/
+!**/*.mps
+!**/*.mpl
+!**/*.msd
+!**/lib/
+!**/lib/*.jar
